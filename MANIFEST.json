@@ -1,0 +1,38 @@
+{
+  "dataset": "Fund Tax Check 2025 US Mutual Fund & ETF State Tax Dataset",
+  "version": "2026.12.15",
+  "license": "CC0-1.0",
+  "website": "https://fundtaxcheck.com",
+  "mcp_endpoint": "https://fundtaxcheck.com/mcp",
+  "stats": {
+    "total_funds": 1641,
+    "total_issuers": 7,
+    "verified_cusips": 248
+  },
+  "files": [
+    {
+      "file": "usgo_2025.csv",
+      "rows": 1557,
+      "bytes": 421327,
+      "sha256": "243fe9e38efacf992584aec189e1d4d468dfee1d644c0a49784aa96968adb09e"
+    },
+    {
+      "file": "muni_state_2025.csv",
+      "rows": 3218,
+      "bytes": 599864,
+      "sha256": "180c7c5e38c4c2aced3b3d4675d2f55de814a7ac33ca0e7decac1afeb286b272"
+    },
+    {
+      "file": "amt_2025.csv",
+      "rows": 46,
+      "bytes": 8512,
+      "sha256": "97aba2ef800d221341c840e33e4144c20f496b0265f3e5af566b5f7862ae6366"
+    },
+    {
+      "file": "sources_2025.csv",
+      "rows": 11,
+      "bytes": 3229,
+      "sha256": "7dc93d985297cdf7ff2ff2c6fd42c0583506445a587e71dd5e4cbb393ecf718d"
+    }
+  ]
+}
